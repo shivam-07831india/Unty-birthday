@@ -1,0 +1,403 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff5f8;
+    color: #78334e;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+
+nav {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.94);
+    box-shadow: 0 3px 20px #e7b1c8;
+}
+
+.logo {
+    color: #bd3979;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #78334e;
+    margin-left: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d63384;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 130px 20px 60px;
+    background:
+        radial-gradient(circle at top, #fff, transparent 50%),
+        linear-gradient(135deg, #ffe0eb, #fff0d9, #f9c8dc);
+}
+
+.hero-content {
+    animation: fadeIn 1.5s ease;
+}
+
+.crown {
+    font-size: 65px;
+    animation: float 3s infinite;
+}
+
+.top-text {
+    letter-spacing: 5px;
+    font-size: 13px;
+    color: #9c5a6f;
+    margin: 20px 0;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 95px);
+    color: #bd3979;
+    text-shadow: 3px 4px 15px #e7a4c0;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #a65b40;
+    margin-top: 15px;
+}
+
+.cake {
+    font-size: 90px;
+    margin: 25px;
+    animation: bounce 2s infinite;
+}
+
+.hero-description {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 20px auto 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #bd3979, #df9b43);
+    color: white;
+    padding: 16px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 25px #d98eaf;
+}
+
+.flowers {
+    font-size: 30px;
+    margin-top: 35px;
+}
+
+/* Wishes */
+
+.wishes {
+    padding: 110px 8%;
+    text-align: center;
+    background: #fff8fa;
+}
+
+.section-heading span {
+    color: #c88b38;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #bd3979;
+    margin: 20px 0;
+}
+
+.line {
+    width: 100px;
+    height: 4px;
+    background: #d9a34d;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.wish-card {
+    max-width: 850px;
+    margin: 55px auto 0;
+    background: white;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 10px 35px #e8b6cc;
+    line-height: 2;
+    font-size: 18px;
+    border: 1px solid #f1d3df;
+}
+
+.card-icon {
+    font-size: 55px;
+}
+
+.wish-card h2 {
+    color: #bd3979;
+    margin: 20px 0;
+}
+
+.wish-card p {
+    margin: 20px 0;
+}
+
+.wish-card h3 {
+    color: #c78c39;
+    font-size: 29px;
+    margin-top: 35px;
+}
+
+.signature {
+    margin-top: 20px;
+    color: #bd3979;
+    font-style: italic;
+}
+
+/* Blessings */
+
+.blessings {
+    padding: 100px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #ffe6ef, #fff4e5);
+}
+
+.blessings h2 {
+    font-size: 40px;
+    color: #bd3979;
+    margin-bottom: 45px;
+}
+
+.blessing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.blessing-box {
+    padding: 30px 18px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e9b4ca;
+    transition: 0.4s;
+}
+
+.blessing-box:hover {
+    transform: translateY(-10px);
+}
+
+.blessing-box div {
+    font-size: 45px;
+}
+
+.blessing-box h3 {
+    color: #bd3979;
+    margin: 15px 0;
+}
+
+.blessing-box p {
+    line-height: 1.7;
+}
+
+/* Surprise */
+
+.surprise {
+    padding: 110px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #a32968, #e17caa, #b77b35);
+}
+
+.gift {
+    font-size: 90px;
+    animation: bounce 2s infinite;
+}
+
+.surprise h1 {
+    font-size: clamp(30px, 5vw, 50px);
+    margin: 25px 0;
+}
+
+.surprise p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.surprise button {
+    margin-top: 30px;
+    padding: 17px 35px;
+    background: #fff;
+    color: #b52f72;
+    border: none;
+    border-radius: 40px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.surprise button:hover {
+    transform: scale(1.1);
+}
+
+#surprise-message {
+    margin-top: 35px;
+    line-height: 1.7;
+    font-size: 25px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: #722747;
+    color: white;
+    line-height: 2;
+}
+
+.footer-heart {
+    font-size: 45px;
+    animation: heartbeat 1s infinite;
+}
+
+footer h2 {
+    margin: 15px;
+}
+
+.copyright {
+    margin-top: 25px;
+    color: #f3c5d8;
+}
+
+/* Music Button */
+
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1500;
+    background: #bd3979;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* Floating particles */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 2000;
+    animation: floatUp 6s linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 750px) {
+
+    nav {
+        padding: 15px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .blessing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wish-card {
+        padding: 25px;
+        font-size: 16px;
+    }
+
+    .blessings h2 {
+        font-size: 30px;
+    }
+}
+
+@media(max-width: 400px) {
+    .blessing-grid {
+        grid-template-columns: 1fr;
+    }
+}
